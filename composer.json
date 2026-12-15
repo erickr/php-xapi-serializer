@@ -12,14 +12,14 @@
         }
     ],
     "require": {
-        "php": "^7.4 || ^8.0",
+        "php": "^8.0",
         "php-xapi/exception": "^v1.0",
         "php-xapi/json-test-fixtures": "^v3.0",
         "php-xapi/model": "^4.0",
         "php-xapi/test-fixtures": "^v2.0"
     },
     "require-dev": {
-        "phpspec/phpspec": "^7.0"
+        "phpspec/phpspec": "^7.0 || ^8.0"
     },
     "conflict": {
         "xabbuh/xapi-serializer": "*"
